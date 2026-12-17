@@ -48,6 +48,7 @@ description: >-
 | Запись, сравнение и перенос результатов | [Дневник](references/logging.md) и [обязательная запись в форк](references/fork-storage.md) |
 | Выбор гипертрофии, силы, пауэрлифтинга или совмещения | [Режимы](references/training-modes.md) и [настройки](references/training-modes.json) |
 | Проектирование программы, техника обучения, контроль и соблюдение | [Работа тренера](references/coaching-framework.md) и [учебные планы](references/education-sources.json) |
+| Соревновательный подъём на бицепс, подготовка к 1ПМ и проверка техники в классике | [Принципы и контроль нагрузки](references/competition-curl.md) и [данные по подъёму](references/curl-evidence.md) |
 | Объём, частота, прогрессия, плато, разгрузка | [Тренировки](references/training.md), [прогрессия](references/progression-recovery.md), [карточки решений](references/decision-cards.json) |
 | Питание и масса тела | [Питание](references/nutrition.md) и [измерения](references/measurement.md) |
 | Сон, кардио, восстановление | [Восстановление](references/sleep-recovery.md) |
