@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-18",
+  "scope": "Целевой поиск по русскоязычным и англоязычным ресурсам, без ограничения года. Для эффективности приоритет у тренировочных работ и обзоров на взрослых с измерением силы. Проверка правил отдельно. Базовые ссылки, доступ и выводы приведены в curl-evidence.md.",
+  "searches": [
+    {
+      "service": "Web search, включая PubMed, PMC, страницы журналов, тренеров и федераций",
+      "query": [
+        "PubMed resistance training one repetition maximum biceps curl elbow flexors 1RM training study heavy load specificity practising the test elbow flexion 1RM",
+        "strict curl competitive biceps curl training strength elbow flexion 1RM powerlifting study volume biceps randomized trained men barbell curl",
+        "biceps curl strength resistance training 1RM training volume direct indirect multi joint elbow flexion 6 9 sets Heaselgrave biceps strength men 1 RM",
+        "Pubmed strength volume frequency indirect Pelland resistance training meta regression 2026 strength specificity load volume frequency strength hypertrophy",
+        "\"biceps curl\" \"1RM\" practicing the test elbow flexion 1RM practice Dankel Mattocks strength 8 weeks untrained arm curl PubMed",
+        "\"elbow flexion\" \"practicing\" test maximum Dankel muscle 1RM training PubMed \"21\"",
+        "\"arm curl\" \"1RM\" frequency trained strength elbow flexion 1rm free weight barbell biceps training resistance studies 1RM site:pubmed.ncbi.nlm.nih.gov",
+        "\"strict curl\" competition powerlifting performance training 1RM biceps curls sports science studies elbow flexion national strength curl 1RM strength barbell trial",
+        "Australian volume load strength biceps 1RM \"Elbow Flexor Adaptations to Failure Versus Repetitions-in-Reserve Training\" study strength 1RM PubMed elbow flexors",
+        "site:pubmed.ncbi.nlm.nih.gov 1RM elbow flexion 1RM direct curls daily test strength resistance \"elbow flexion\" arm curls Dankel unilateral muscle strength 21 days",
+        "\"strict curl\" competition training max strength biceps isometric sticking point muscle performance technique powerlifters journal \"strict curl\" study research athletes",
+        "powerlifting barbell curl biceps 1rm training program curls strength powerlifting elbow flexion high load low load 1RM resistance trained men resistance exercise biceps curl study 8 weeks strength curl barbell untrained trained randomized exercise load",
+        "\"Elbow Flexor Adaptations\" \"0.588\" 95 RIR table biceps training 95% HDI 1RM results 1.66",
+        "site:mdpi.com elbow flexor adaptations failure repetitions reserve 2026 1RM table 61 85% HDI erratum differences -0.491",
+        "\"barbell curl\" \"1RM\" 90 % 80 % repetitions Shimano table arm curl 1rm 80% repetitions maximum data free weight",
+        "\"biceps curl\" \"one repetition maximum\" 1-repetition maximum arm curl reps table 80% Shimano study bench curl squat reps 90 trained"
+      ],
+      "selected_or_cross_checked": [
+        "10.1123/ijspp.2018-0427",
+        "10.3390/muscles5030061",
+        "PMID:27875635",
+        "PMID:17194239"
+      ],
+      "selection_reason": "Прямые данные о сгибаниях с исходом 1ПМ или числе повторений. Одна лишь ЭМГ, изометрия и размер мышцы не дают ответа о динамическом максимуме."
+    },
+    {
+      "service": "Web search, включая PubMed, PMC, страницы журналов, тренеров и федераций",
+      "query": [
+        "strength training prescription resistance 1RM higher load frequency weekly strength 2026 ACSM position stand PubMed systematic review multiset strength",
+        "Pubmed periodization volume equated strength 1rm Moesgaard meta-analysis strength failure proximity repetitions in reserve Robinson ACSM powerlifting",
+        "site:pubmed.ncbi.nlm.nih.gov Effects of resistance training frequency on gains in muscular strength grgic meta 2018 volume equated",
+        "site:pubmed.ncbi.nlm.nih.gov \"practicing the test\" strength 1RM Mattocks elbow flexion 1RM curls Dankel",
+        "powerlifting resistance exercise rest intervals strength Grgic trained men 2 minutes prospective Pubmed",
+        "pubmed proximity to failure RIR 1RM strength meta 2024 Robinson regulation autoregulation maximum strength RPE meta analysis trained loads",
+        "tapering peaking maximal strength powerlifting review percentage Pritchard Travis days PubMed powerlifters strength 1RM",
+        "effects exercise order 1RM meta-analysis strength first Nunes Pubmed exercise order biceps curls strength rest periods Grgic trained",
+        "site:pubmed.ncbi.nlm.nih.gov autoregulation RPE strength vs percentage based 1RM meta analysis strength 2022 strength trained individuals autoregulated",
+        "site:pubmed.ncbi.nlm.nih.gov accuracy predicting proximity to failure RIR systematic meta analysis repetitions accuracy",
+        "site:pubmed.ncbi.nlm.nih.gov 1RM test retest reliability systematic strength tests CV 1 repetition maximum 1RM one repetition maximum Grgic reliability",
+        "site:pubmed.ncbi.nlm.nih.gov 1 repetition maximum biceps curl 1RM testing reliability familiarization trained men arm curl EZ bar typical error strength"
+      ],
+      "selected_or_cross_checked": [
+        "PMID:41843416",
+        "PMID:37414459",
+        "PMID:35044672",
+        "PMID:29470825",
+        "PMID:41343037",
+        "PMID:32077380",
+        "PMID:38970765",
+        "PMID:28933024",
+        "PMID:35038063",
+        "PMC7552788",
+        "PMID:32681399"
+      ],
+      "selection_reason": "Обзоры нагрузки, частоты, приоритета, усилия, отдыха и подготовки к 1ПМ. Не переносить ранги на единственное упражнение напрямую."
+    },
+    {
+      "service": "Web search, включая PubMed, PMC, страницы журналов, тренеров и федераций",
+      "query": [
+        "competitive strict curl training program world record competition strict curl how to train strength sets reps curl training program Tim Henriques powerlifting",
+        "competition strict curl strength athlete template powerlifting heavy light strict curl program peaking champion strict curl 1rm",
+        "\"классический подъем на бицепс\" программа подготовки к соревнованиям пауэрспорт цикл штанги соревновательный на силу примеры",
+        "подготовка спортсменов в подъёме штанги на бицепс методика соревновательный строгий бицепс пауэрспорт исследование подготовка микроцикл",
+        "\"strict curl\" \"weeks\" cycle competition strength training two days a week Tim Henriques 8 week sample strict curl program All about powerlifting",
+        "\"строгий подъем на бицепс\" программа соревнования цикл чередую тяжелую легкую тренировки программа подъема Андрей Смаев Артем Жигалов Денис Цыпленков Сарычев сборник",
+        "powerlifting programming powerlifting book relative intensity specificity periodization powerlifting human kinetics powerlifting essentials NSCA book sample free Greg Nuckols peaking",
+        "пауэрлифтинг Шейко книга планирование нагрузки интенсивность пауэрлифтинг Борис Иванович Шейко учебник тренировочный процесс микроцикл варьирование",
+        "\"классический подъем на бицепс\" \"программа\" без опоры подготовка пауэрспорт WRPF подъемы дни тяжелая программа пауэрспорт без стены",
+        "«строгому подъему на бицепс» «методика» спортсменов Подготовка пауэрспорт эксперимент подъем штанги на бицепс пауэрспорт сборник pdf",
+        "Nasa powersports curl training how to train barbell curl standing national champion power sports curl powerlifting training no wall program",
+        "\"curl\" \"NASA\" powersports curl sample routine meet biceps curl training program Larry Donahue",
+        "\"строгий подъём\" \"подготовки\" подъем на бицепс \"процентов\" соревновательный чемпион интервью программа тяжелая лёгкая 2 раза в неделю\",\"бицепс\" Сакович \"классика\" подъём подготовка Ефремов тренировки вес подъем на бицепс классика",
+        "Чемпион армлифтинг классический подъём на бицепс WRPF как тренируется программа тренировки \"классику\" подготовка неделю тренер бицепс штанга",
+        "classic curl training \"классический подъем на бицепс\" \"тренировок\" 1ПМ цикл сайт классический подъем подготовка нормативы сайт классика Программа 1ПМ",
+        "\"классический подъём на бицепс\" подготовка цикл без стенки тренировочный план цикл пауэрспорт WRPF 8 недель набор силы site:power35.ru OR site:powerlifting.ru OR site:powerlifting.su OR site:ironworld.ru OR site:powerlifter.ru OR site:powerlifting-nn.ru",
+        "\"power curl\" \"curl\" powerlifting workout cycle curl classic curl competition no wall ez bar power curl rules strength 1rm programming power curls John McKean",
+        "\"curl\" \"curl program\" powerlifting competition training strict curl power curl John programme powerlifting peak strict curl 2024 percentage strength class 1rm meet Jake Woodruff"
+      ],
+      "selected_or_cross_checked": [
+        "Шейко, гл. 6.1",
+        "Henriques, T Nation",
+        "Strongshop, программа строгого",
+        "Сакович, интервью"
+      ],
+      "selection_reason": "Выбраны доступные описания дозировки и места упражнения. Коммерческие анонсы без протокола и демонстрации одного повтора исключены. Общий доступ к книге и программам не приравнивается к проверке эффективности."
+    },
+    {
+      "service": "Web search, включая PubMed, PMC, страницы журналов, тренеров и федераций",
+      "query": [
+        "WRPF Россия классический подъем на бицепс технические правила 4.3 2026 нормативы КМС допинг контроль site:wrpf.pro",
+        "соревнования классический подъём на бицепс WRPF правила WEPF Россия нормативы 90 65 2026 2027 сайт федерации wrpf pdf",
+        "site:wrpf.pro нормативы WRPF пауэрспорт \"классический\" подъем на бицепс ДК 2026 нормативы мужчины",
+        "WRPF федерация России нормативы классический подъем на бицепс любители WRPF.pro PDF официальные нормативы КМС МС 90",
+        "site:wrpf.pro \"Технические правила\" \"Пауэрспорт\" правила подъем на бицепс EZ",
+        "site:wrpf.pro \"Технические правила\" \"подъему на бицепс\" 2026 классический по пауэрспорту",
+        "WRPF правила классический подъем на бицепс пауэрспорт WRPF 2026 россия регламент \"назад\"",
+        "\"классический подъём на бицепс\" \"65\" WRPF КМС нормативы без допинг тестирования таблица 90 72,5 2026 1 апреля site:wrpf.ru OR site:wrpf.pro OR site:wrpf.kz OR site:npa-wrpf.kz",
+        "\"Классический подъем на бицепс\" WRPF pdf спортивные нормативы 2025 2026 WRPFrussia 65 72,5 57,5 чемпионат Европы без экипировки весовые",
+        "\"Классический подъем на бицепс ДК\" 90 норматив 75 кг КМС 65 МС WRPF 2026 \"нормативы\" Федерация пауэрлифтинга WRPF СПР Москва 2026",
+        "\"Классический подъем на бицепс\" 75 65 55 42,5 2026 WRPF МС КМС 90 \"ДК\" изменения нормативы Россия",
+        "site:powertable.ru \"WRPF Классический подъем на бицепс ДК\" МС 90 нормативы таблица 2026 года 75 65 Россия",
+        "site:wrpf.pro нормативы powertable спорт КМС \"Классический\" \"ДК\" повышение 2026 бицепс изменения",
+        "site:wrpf.pro \"нормативы\" изменены 2026 февраль март новые подняты дополнительные упражнения бицепс 2025 ДК",
+        "site:wrpf.pro \"PowerTable\" сервис разрядные нормативы",
+        "site:wrpf.pro 2027 февраль Москва календарь чемпионат 6 7 классический бицепс"
+      ],
+      "selected_or_cross_checked": [
+        "WRPF §4.3",
+        "wrpf.pro/normativy/",
+        "Sports.ru 3384589",
+        "belarus-powerlifting.by/dokumenty/wrpf-classic-curl/"
+      ],
+      "selection_reason": "Дисциплина и регламент. Вспомогательные таблицы расходятся, официальный файл нормативов не удалось проверить. Поэтому численные пороги не включены как постоянный параметр."
+    },
+    {
+      "service": "Web search, включая PubMed, PMC, страницы журналов, тренеров и федераций",
+      "query": [
+        "\"Heaselgrave\" 2018-0427 erratum correction resistance training biceps dose response",
+        "\"Moesgaard\" periodization 2022 correction criticism meta-analysis strength comment letter periodisation 1RM",
+        "10.1136/bjsports-2023-106807 correction erratum BJSM resistance training prescription 2023",
+        "site:link.springer.com Heaselgrave training volume correction Pelland Robinson proximity failure 1rm strength erratum meta-analysis correction",
+        "site:pubmed.ncbi.nlm.nih.gov ACSM overview of reviews Resistance Training Prescription for muscle function erratum correction 2026 critiques periodization Grgic",
+        "site:pubmed.ncbi.nlm.nih.gov comment meta-analysis periodization strength Moesgaard linear undulating erratum reply"
+      ],
+      "selected_or_cross_checked": [
+        "10.1123/ijspp.2018-0427",
+        "10.1007/s40279-021-01636-1",
+        "10.1136/bjsports-2023-106807"
+      ],
+      "selection_reason": "Проверка поправок и противоречий. В просмотренной выдаче исправлений ключевых выводов не найдено. Отдельно у Vasconcelos выявлено расхождение в процентах HDI в аннотации и результатах. Полная проверка Crossmark всего корпуса не проводилась."
+    },
+    {
+      "service": "Web search, включая PubMed, PMC, страницы журналов, тренеров и федераций",
+      "query": [
+        "site:orthoinfo.aaos.org biceps tendon tear elbow sudden pain weakness pop elbow"
+      ],
+      "selected_or_cross_checked": [
+        "AAOS Biceps Tendon Tear at the Elbow"
+      ],
+      "selection_reason": "После общего поиска использована профильная страница AAOS о локте. Не используется для дозировки нагрузки."
+    }
+  ]
+}

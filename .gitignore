@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.lock
+.DS_Store
+.env
+.env.*
+*.private.*
+medical-private/
+**/user-context.*
+
+# Local diary is private by default.
+/coach-data/*/
