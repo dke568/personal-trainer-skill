@@ -19,6 +19,13 @@ def validate(skill, scenarios=None):
     check({m['id'] for m in modes}=={'hypertrophy','strength','hybrid'} and len(modes)==3,'invalid modes')
     for m in modes:
         check(set(m['evidence_ids'])<=ids and m.get('programming') and m.get('monitor'),'invalid mode evidence/rules')
+    routes={'strength': 'powerlifting', 'hypertrophy': 'bodybuilding', 'hybrid': 'powerbuilding'}
+    for mode in modes:
+        route=mode['discipline']
+        key=routes[mode['id']]
+        check(route['id']==key and route['status'] in {'reserved','ready'}, 'invalid discipline')
+        check(route['guide']==f'disciplines/{key}/README.md'
+              and (skill/'references'/route['guide']).is_file(), 'missing discipline guide')
     coverage=read('evidence-coverage.json')
     check(len(coverage['records'])==len(sources) and {r['source_id'] for r in coverage['records']}==ids,'incomplete source map')
     from collections import Counter
@@ -65,7 +72,7 @@ def validate(skill, scenarios=None):
         p=skill/'references'/t['reference'];check(p.is_file(),'missing topic reference '+str(p))
     edu=read('education-sources.json')['sources'];check(len(edu)>=3,'incomplete educational coverage')
     check(not(ids & {e['id'] for e in edu}),'education counted as research')
-    for file in [skill/'SKILL.md',*(skill/'references').glob('*.md')]:
+    for file in [skill/'SKILL.md',*(skill/'references').rglob('*.md')]:
         for link in re.findall(r'\]\(([^)]+)\)',file.read_text(encoding='utf-8')):
             if not link.startswith(('https://','http://','#')):
                 check((file.parent/link.split('#')[0]).is_file(),'broken link '+str(file)+': '+link)

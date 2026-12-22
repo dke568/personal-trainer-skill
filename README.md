@@ -6,7 +6,19 @@
 Этот форк перерабатывает [npapatheodorou/personal-trainer-skill](https://github.com/npapatheodorou/personal-trainer-skill).
 Архитектурные идеи других проектов и условия использования описаны в [ATTRIBUTION.md](ATTRIBUTION.md).
 
-**Новый чат начинает здесь: [CURRENT — точка продолжения](coach-data/danya/CURRENT.md).**
+**Здесь ведётся личный дневник владельца.** Для продолжения своей тренировки владелец открывает [CURRENT](coach-data/danya/CURRENT.md). У этой ветки есть персональные файлы и история.
+
+**Для нового атлета** используйте [отдельный стартовый комплект](https://github.com/dke568/personal-trainer-skill/tree/coach-starter). В нём есть инструкции для обычного чата и отдельного частного репозитория. Обычный Fork этого проекта переносит историю и остаётся публичным.
+
+## Три направления
+
+| Раздел | Готовность | Что получает тренер |
+|---|---|---|
+| [Пауэрлифтинг](science-based-coach/references/disciplines/powerlifting/README.md) | Готов | Построение цикла, практика трёх движений, прогрессия, подводка, источники и расчёты |
+| [Бодибилдинг](science-based-coach/references/disciplines/bodybuilding/README.md) | Только раздел | Пока доступны прежние материалы по гипертрофии |
+| [Пауэрлифтинг + бодибилдинг](science-based-coach/references/disciplines/powerbuilding/README.md) | Только раздел | Сохраняются прежние правила приоритета |
+
+[Как тренер выбирает раздел](science-based-coach/references/disciplines/README.md) · [Решения по архитектуре и проверка сборки](docs/COACH-DIRECTIONS.md)
 
 ## Концепт
 

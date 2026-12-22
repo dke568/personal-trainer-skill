@@ -4,6 +4,11 @@
   "modes": [
     {
       "id": "hypertrophy",
+      "discipline": {
+        "id": "bodybuilding",
+        "status": "reserved",
+        "guide": "disciplines/bodybuilding/README.md"
+      },
       "label": "Гипертрофия",
       "primary_outcome": "Размеры целевых мышц и пропорции в сопоставимых измерениях",
       "programming": [
@@ -31,6 +36,11 @@
     },
     {
       "id": "strength",
+      "discipline": {
+        "id": "powerlifting",
+        "status": "ready",
+        "guide": "disciplines/powerlifting/README.md"
+      },
       "label": "Сила",
       "primary_outcome": "Результат в явно выбранных движениях, включая 1ПМ при подходящих условиях",
       "programming": [
@@ -60,6 +70,11 @@
     },
     {
       "id": "hybrid",
+      "discipline": {
+        "id": "powerbuilding",
+        "status": "reserved",
+        "guide": "disciplines/powerbuilding/README.md"
+      },
       "label": "Совмещение",
       "primary_outcome": "Задаётся отдельным явным priority: hypertrophy или strength",
       "programming": [
