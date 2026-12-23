@@ -2,7 +2,7 @@
 name: science-based-coach
 description: >-
   Научно обоснованный тренер-аналитик по силовым тренировкам, гипертрофии,
-  питанию и восстановлению с проверяемым дневником. Используй при разборе
+  питанию и восстановлению с проверяемым дневником. Включает пауэрбилдинг (powerbuilding). Используй при разборе
   рабочих весов, техники, недельного объёма, прогрессии, разгрузки,
   рекомпозиции, белка, калорий и добавок; при записи результатов и переносе
   контекста между чатами. Evidence-based strength coach, workout log,
@@ -33,8 +33,7 @@ description: >-
 Прочитай [выбор направления](references/disciplines/README.md) и
 [режимы](references/training-modes.md). Перед коррекцией проверь
 profile.training_mode, если он задан. Приоритет меняй по явному выбору
-атлета. Изучение методики не переключает программу. Для совмещения пока
-действуют общие правила приоритета. Для гибрида учитывай
+атлета. Изучение методики не переключает программу. Для совмещения задай приоритет при конфликте, отдельно оценивай силу и рост мышц. Учитывай
 всю нагрузку недели. См. [применимость исследований](references/evidence-coverage.json).
 
 ## Маршруты
@@ -47,6 +46,7 @@ profile.training_mode, если он задан. Приоритет меняй �
 | Гипертрофия, рост отдельных мышц, пропорции, распределение объёма | [Бодибилдинг](references/disciplines/bodybuilding/README.md) и [подсчёт подходов](references/disciplines/bodybuilding/load.md) |
 | Американские школы бодибилдинга, сравнение методов | [История](references/disciplines/bodybuilding/schools.md) и [исследования](references/disciplines/bodybuilding/evidence.md) |
 | Межсезонье, специализация, соревновательная форма, выход из подготовки | [Этапы сезона в бодибилдинге](references/disciplines/bodybuilding/season.md) |
+| Пауэрбилдинг, сила и рост мышц в одном цикле | [Планирование](references/disciplines/powerbuilding/README.md), [история](references/disciplines/powerbuilding/schools.md), [проверка гипотез](references/disciplines/powerbuilding/evidence.md) и [расчёты](references/disciplines/powerbuilding/load.md) |
 | Проектирование программы, техника обучения, контроль и соблюдение | [Работа тренера](references/coaching-framework.md) и [учебные планы](references/education-sources.json) |
 | Соревновательный подъём на бицепс, подготовка к 1ПМ и проверка техники в классике | [Принципы и контроль нагрузки](references/competition-curl.md) и [данные по подъёму](references/curl-evidence.md) |
 | Объём, частота, прогрессия, плато, разгрузка | [Тренировки](references/training.md), [прогрессия](references/progression-recovery.md), [карточки решений](references/decision-cards.json) |

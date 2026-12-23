@@ -71,7 +71,7 @@ class BodybuildingGuide(unittest.TestCase):
         self.assertEqual(guide['discipline']['status'], 'ready')
         self.assertEqual(guide['status'], 'guidance_only_not_selected_or_saved')
         self.assertEqual(training_modes.guidance('hybrid', 'hypertrophy')['discipline']['status'],
-                         'reserved')
+                         'ready')
         data = export_starter.collect()
         for filename in ('README.md', 'load.md', 'schools.md', 'evidence.md', 'season.md'):
             path = BB / filename

@@ -23,8 +23,8 @@ class Directions(unittest.TestCase):
         for mode, priority, key, status in (
             ('strength', None, 'powerlifting', 'ready'),
             ('hypertrophy', None, 'bodybuilding', 'ready'),
-            ('hybrid', 'strength', 'powerbuilding', 'reserved'),
-            ('hybrid', 'hypertrophy', 'powerbuilding', 'reserved')
+            ('hybrid', 'strength', 'powerbuilding', 'ready'),
+            ('hybrid', 'hypertrophy', 'powerbuilding', 'ready')
         ):
             guide = training_modes.guidance(mode, priority)
             self.assertEqual(guide['id'], mode)

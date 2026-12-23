@@ -12,6 +12,7 @@ SKILL = 'science-based-coach/'
 REF = SKILL + 'references/'
 PL = REF + 'disciplines/powerlifting/'
 BB = REF + 'disciplines/bodybuilding/'
+PB = REF + 'disciplines/powerbuilding/'
 FILES = {
     'README.md': 'starter/README.md', 'AGENTS.md': 'starter/AGENTS.md',
     'coach-data/INDEX.md': 'starter/INDEX.md',
@@ -21,7 +22,7 @@ FILES = {
 SHARED = [
     '.gitattributes', '.gitignore', 'ATTRIBUTION.md', SKILL + 'SKILL.md', SKILL + 'agents/openai.yaml',
     *(SKILL + 'scripts/' + name + '.py' for name in (
-        'coach_tools', 'diary_backup', 'fork_diary', 'hypertrophy_load', 'powerlifting_load',
+        'coach_tools', 'diary_backup', 'fork_diary', 'hypertrophy_load', 'powerlifting_load', 'powerbuilding_load',
         'state_summary', 'training_modes', 'validate_pack')),
     *(REF + name + '.md' for name in (
         'backup-recovery', 'coaching-framework', 'comparability', 'competition-curl', 'curl-evidence',
@@ -35,6 +36,7 @@ SHARED = [
         '', 'powerlifting/', 'bodybuilding/', 'powerbuilding/')),
     PL + 'schools.md', PL + 'evidence.md', PL + 'load.md',
     BB + 'schools.md', BB + 'evidence.md', BB + 'load.md', BB + 'season.md',
+    PB + 'schools.md', PB + 'evidence.md', PB + 'load.md',
 ]
 FILES.update({name: name for name in SHARED})
 
@@ -56,7 +58,8 @@ def reviewed_text(root, name):
 def compact(prompt, files):
     sections = [prompt.rstrip()]
     articles = ('README.md', 'schools.md', 'load.md', 'evidence.md')
-    for path in [PL + n for n in articles] + [BB + n for n in (*articles, 'season.md')]:
+    paths = [PL + n for n in articles] + [BB + n for n in (*articles, 'season.md')]
+    for path in paths + [PB + n for n in articles]:
         name = path.rsplit('/', 1)[1]
         text = files[path]
         text = re.sub(r'^\[К?[^\n]*?\]\([^\n]*?\) · .*$', '', text, flags=re.M)

@@ -13,6 +13,7 @@ selected_at=фактическая дата записи; source=user_report; st
 При hybrid без приоритета не менять программу молча — назвать выбор неуточнённым.
 Менять программу отдельным plan_adjustment с plan-событием и критерием пересмотра.
 Набор доступных методик и их статус см. в [разделах](disciplines/README.md).
+Для одновременного роста силы и мышц открой [пауэрбилдинг](disciplines/powerbuilding/README.md) и [пример расчёта](disciplines/powerbuilding/load.md).
 Описания режимов и источники: training-modes.json; проверка: scripts/training_modes.py.
 
 ## Практическая разница
