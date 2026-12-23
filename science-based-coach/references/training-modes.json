@@ -6,7 +6,7 @@
       "id": "hypertrophy",
       "discipline": {
         "id": "bodybuilding",
-        "status": "reserved",
+        "status": "ready",
         "guide": "disciplines/bodybuilding/README.md"
       },
       "label": "Гипертрофия",

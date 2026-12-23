@@ -22,7 +22,7 @@ class Directions(unittest.TestCase):
     def test_existing_modes_keep_identity_and_do_not_create_programs(self):
         for mode, priority, key, status in (
             ('strength', None, 'powerlifting', 'ready'),
-            ('hypertrophy', None, 'bodybuilding', 'reserved'),
+            ('hypertrophy', None, 'bodybuilding', 'ready'),
             ('hybrid', 'strength', 'powerbuilding', 'reserved'),
             ('hybrid', 'hypertrophy', 'powerbuilding', 'reserved')
         ):

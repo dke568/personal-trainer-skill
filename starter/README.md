@@ -27,7 +27,7 @@
 | Раздел | Состояние |
 |---|---|
 | [Пауэрлифтинг](science-based-coach/references/disciplines/powerlifting/README.md) | Готовы цикл, распределение нагрузки, прогрессия, подводка и источники |
-| [Бодибилдинг](science-based-coach/references/disciplines/bodybuilding/README.md) | Раздел зарезервирован |
+| [Бодибилдинг](science-based-coach/references/disciplines/bodybuilding/README.md) | Школы США, прогрессия, объём, этапы сезона и научная проверка |
 | [Пауэрлифтинг + бодибилдинг](science-based-coach/references/disciplines/powerbuilding/README.md) | Раздел зарезервирован |
 
 В полном комплекте остаются базовые режимы, дневник, справочники по тренировкам, восстановлению и питанию, отдельная методика подъёма на бицепс и [реестр исследований](science-based-coach/references/sources.json). [Происхождение проекта](ATTRIBUTION.md).

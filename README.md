@@ -15,8 +15,10 @@
 | Раздел | Готовность | Что получает тренер |
 |---|---|---|
 | [Пауэрлифтинг](science-based-coach/references/disciplines/powerlifting/README.md) | Готов | Построение цикла, практика трёх движений, прогрессия, подводка, источники и расчёты |
-| [Бодибилдинг](science-based-coach/references/disciplines/bodybuilding/README.md) | Только раздел | Пока доступны прежние материалы по гипертрофии |
+| [Бодибилдинг](science-based-coach/references/disciplines/bodybuilding/README.md) | Готов | Школы США, план роста, специализация, недельный объём, подготовка к сцене и источники |
 | [Пауэрлифтинг + бодибилдинг](science-based-coach/references/disciplines/powerbuilding/README.md) | Только раздел | Сохраняются прежние правила приоритета |
+
+Раздел бодибилдинга в этой ветке разработан отдельно. Обновление личной ветки разработки не публикует новую версию стартового комплекта.
 
 [Как тренер выбирает раздел](science-based-coach/references/disciplines/README.md) · [Решения по архитектуре и проверка сборки](docs/COACH-DIRECTIONS.md)
 
