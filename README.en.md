@@ -6,7 +6,7 @@ Start a new chat, attach **COACH.en.md** and say “Learn about my training, hel
 
 ## Keep a personal diary
 
-Use an **independent private** repository, owned by you. A public fork is suitable for contributing to shared methods. Never put personal records in it. If **Use this template** is available, create a new private repository from the default branch alone. Otherwise extract the [blank release](https://github.com/dke568/personal-trainer-skill/archive/refs/heads/coach-starter.zip) and run this from its root with Python 3.10+, Git and an authenticated GitHub CLI.
+Use an **independent private** repository, owned by you. A public fork is suitable for contributing to shared methods. Never put personal records in it. On the [public template](https://github.com/dke568/science-based-coach) choose **Use this template → Create a new repository**. Set it to **Private** and include only the default branch. Otherwise extract the [blank release](https://github.com/dke568/science-based-coach/archive/refs/heads/main.zip) and run this from its root with Python 3.10+, Git and an authenticated GitHub CLI.
 
 ```sh
 python coach-core/setup.py --name my-coach --out ../my-coach --create-private

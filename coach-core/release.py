@@ -9,8 +9,8 @@ from common import decode, digest, encode, path, read, require, transact, write_
 
 MANIFEST = 'coach-core/release.json'
 LEGACY = 'coach-core/legacy.json'
-SOURCE = 'https://github.com/dke568/personal-trainer-skill.git'
-CHANNEL = 'coach-starter'
+SOURCE = 'https://github.com/dke568/science-based-coach.git'
+CHANNEL = 'main'
 ROOT = Path(__file__).resolve().parents[1]
 SEEDS = {'coach-data/INDEX.md', 'coach-config/README.md', 'coach-config/example.json'}
 FIXED = {'coach.py','AGENTS.md','README.md','COACH.md','COACH.en.md',
