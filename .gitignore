@@ -10,3 +10,10 @@ medical-private/
 
 # Local diary is private by default.
 /coach-data/*/
+/coach-config/personal.json
+/coach-config/*.local.*
+/.coach-write.lock
+/.coach-tmp-*
+/backups/
+**/*.backup.json
+**/answers.json

@@ -1,0 +1,21 @@
+{
+  "auto": "Respond in the language of the athlete. Keep IDs, dates and machine fields stable.",
+  "ru": {
+    "goal": "Чего хочешь достичь и по чему поймём, что получилось?",
+    "schedule": "Какие дни и сколько времени есть? Где занимаешься и что есть под рукой?",
+    "history": "Как давно тренируешься? Что делал в последние недели и с каким запасом?",
+    "limits": "Какие движения сейчас стоит исключить или изменить? Достаточно описать ограничения.",
+    "style": "Как удобнее получать план? Можно выбрать язык, единицы, тон и подробность.",
+    "priority": "Если совместить обе цели в полном объёме не получится, что сейчас важнее?",
+    "storage": "Где держим записи — в этом чате или в твоём приватном проекте?"
+  },
+  "en": {
+    "goal": "What would count as progress for you?",
+    "schedule": "Which days, how much time and what equipment do you have?",
+    "history": "What have you been training lately, for how long and with how many reps left?",
+    "limits": "Any movements to skip or adapt? Functional limits are enough.",
+    "style": "Which language, units, tone and level of detail suit you?",
+    "priority": "If the two goals conflict, which one comes first right now?",
+    "storage": "Keep notes in this chat or in your own private project?"
+  }
+}

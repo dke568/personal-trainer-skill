@@ -1,0 +1,11 @@
+{
+  "language": "auto",
+  "tone": "friendly",
+  "detail": "short_in_gym",
+  "units": "kg",
+  "days": [],
+  "equipment": [],
+  "goals": [],
+  "constraints": [],
+  "preferences": []
+}

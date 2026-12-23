@@ -8,7 +8,7 @@ import re
 from fork_diary import git_blob, prepare, require
 
 
-def initial_bundle(meta):
+def initial_bundle(meta, profile_fields=None):
     """The caller obtains fresh GitHub metadata and the person's consent."""
     require(isinstance(meta, dict), 'expected repository metadata')
     require(meta.get('authorized') is True, 'missing diary authorization')
@@ -25,6 +25,11 @@ def initial_bundle(meta):
     branch, day = meta['branch'], meta['recorded_at']
     prefix = 'coach-data/me/'
     profile = {'schema_version': 1, 'athlete_id': 'me', 'as_of': day}
+    if profile_fields:
+        require(set(profile_fields) == {"training_mode"}, "unsupported initial profile")
+        from training_modes import validate_selection
+        validate_selection(profile_fields["training_mode"])
+        profile.update(profile_fields)
     seeds = {
         prefix + 'profile.json': json.dumps(profile, indent=2) + '\n',
         prefix + 'programme.md': '# План пока не согласован\n',

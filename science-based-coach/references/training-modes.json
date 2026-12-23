@@ -6,7 +6,7 @@
       "id": "hypertrophy",
       "discipline": {
         "id": "bodybuilding",
-        "status": "reserved",
+        "status": "ready",
         "guide": "disciplines/bodybuilding/README.md"
       },
       "label": "Гипертрофия",
@@ -72,24 +72,28 @@
       "id": "hybrid",
       "discipline": {
         "id": "powerbuilding",
-        "status": "reserved",
+        "status": "ready",
         "guide": "disciplines/powerbuilding/README.md"
       },
       "label": "Совмещение",
       "primary_outcome": "Задаётся отдельным явным priority: hypertrophy или strength",
       "programming": [
-        "Один общий недельный бюджет",
+        "Единый план с приоритетом на случай конфликта",
+        "Раздельно посчитать практику движения и трудные подходы по мышцам",
         "Целевые силовые движения плюс работа по мышцам",
         "Назвать компромисс при росте утомления"
       ],
       "monitor": [
         "Отдельные показатели мышечных изменений и выбранной силы",
-        "Приоритет определяет решение при конфликте"
+        "Тяжёлые повторы по явному порогу и сопоставимая техника",
+        "Отдельный учёт прямой, косвенной, технической и неуточнённой работы"
       ],
       "evidence_ids": [
         "BB-VS-PL-2014",
         "LOAD-2017",
         "RX-2023",
+        "PERIOD-2022",
+        "PL-TAPER-SURVEY-2026",
         "VOL-2026"
       ],
       "not_implied": [

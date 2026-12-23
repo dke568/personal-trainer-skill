@@ -2,7 +2,7 @@
 name: science-based-coach
 description: >-
   Научно обоснованный тренер-аналитик по силовым тренировкам, гипертрофии,
-  питанию и восстановлению с проверяемым дневником. Используй при разборе
+  питанию и восстановлению с проверяемым дневником. Включает пауэрбилдинг (powerbuilding). Используй при разборе
   рабочих весов, техники, недельного объёма, прогрессии, разгрузки,
   рекомпозиции, белка, калорий и добавок; при записи результатов и переносе
   контекста между чатами. Evidence-based strength coach, workout log,
@@ -16,6 +16,8 @@ description: >-
 Подстраивайся под язык и тон пользователя.
 
 ## С чего начать
+
+В полном комплекте прочитай [порядок знакомства](../coach-core/guide.md) и [протокол обновлений](../coach-core/protocol.md). При их отсутствии доступна консультация в чате. Учитывай подтверждённые настройки из личной копии, особенно дни, доступное оборудование и ограничения.
 
 Для общего вопроса о методике открой нужный раздел без личного дневника.
 Для персонального решения сначала проверь [условия доступа](references/fork-storage.md).
@@ -33,8 +35,7 @@ description: >-
 Прочитай [выбор направления](references/disciplines/README.md) и
 [режимы](references/training-modes.md). Перед коррекцией проверь
 profile.training_mode, если он задан. Приоритет меняй по явному выбору
-атлета. Изучение методики не переключает программу. Два раздела пока
-зарезервированы, опирайся на имеющиеся общие правила. Для гибрида учитывай
+атлета. Изучение методики не переключает программу. Для совмещения задай приоритет при конфликте, отдельно оценивай силу и рост мышц. Учитывай
 всю нагрузку недели. См. [применимость исследований](references/evidence-coverage.json).
 
 ## Маршруты
@@ -43,7 +44,11 @@ profile.training_mode, если он задан. Приоритет меняй �
 | Запись, сравнение и перенос результатов | [Дневник](references/logging.md) и [правила хранения](references/fork-storage.md) |
 | Выбор гипертрофии, силы, пауэрлифтинга или совмещения | [Режимы](references/training-modes.md) и [настройки](references/training-modes.json) |
 | Троеборье, отдельный жим, цикл к старту, прогрессия, пик | [Пауэрлифтинг](references/disciplines/powerlifting/README.md) |
-| Школы СССР, США и России, сравнение подходов | [История и метод](references/disciplines/powerlifting/schools.md) и [исследования](references/disciplines/powerlifting/evidence.md) |
+| Школы пауэрлифтинга СССР, США и России | [История и метод](references/disciplines/powerlifting/schools.md) и [исследования](references/disciplines/powerlifting/evidence.md) |
+| Гипертрофия, рост отдельных мышц, пропорции, распределение объёма | [Бодибилдинг](references/disciplines/bodybuilding/README.md) и [подсчёт подходов](references/disciplines/bodybuilding/load.md) |
+| Американские школы бодибилдинга, сравнение методов | [История](references/disciplines/bodybuilding/schools.md) и [исследования](references/disciplines/bodybuilding/evidence.md) |
+| Межсезонье, специализация, соревновательная форма, выход из подготовки | [Этапы сезона в бодибилдинге](references/disciplines/bodybuilding/season.md) |
+| Пауэрбилдинг, сила и рост мышц в одном цикле | [Планирование](references/disciplines/powerbuilding/README.md), [история](references/disciplines/powerbuilding/schools.md), [проверка гипотез](references/disciplines/powerbuilding/evidence.md) и [расчёты](references/disciplines/powerbuilding/load.md) |
 | Проектирование программы, техника обучения, контроль и соблюдение | [Работа тренера](references/coaching-framework.md) и [учебные планы](references/education-sources.json) |
 | Соревновательный подъём на бицепс, подготовка к 1ПМ и проверка техники в классике | [Принципы и контроль нагрузки](references/competition-curl.md) и [данные по подъёму](references/curl-evidence.md) |
 | Объём, частота, прогрессия, плато, разгрузка | [Тренировки](references/training.md), [прогрессия](references/progression-recovery.md), [карточки решений](references/decision-cards.json) |
